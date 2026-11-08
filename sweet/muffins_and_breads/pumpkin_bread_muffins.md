@@ -6,17 +6,17 @@
 
 Muffins
 * Nonstick vegetable oil spray
-* 2 1/2 cups all-purpose flour
+* 300g all-purpose flour
 * 2 tsp ground cinnamon
-* 2 tsp kosher salt
+* 10g kosher salt
 * 1 tsp baking powder
 * 1/2 tsp baking soda
 * 1/2 tsp freshly grated nutmeg
 * 1/8 tsp ground cloves
 * 2 large eggs, room temp OR 1/2 cup unseeetened apple sauce to make the muffins vegan
-* 15-oz Libby's canned pumpkin purée
+* 425g (15 oz) Libby's canned pumpkin purée
 * 1 tbsp plus 1 tsp finely grated ginger (from about one 3" piece fresh ginger)
-* 1 1/2 cups granulated sugar
+* 300g granulated sugar
 * 1 cup extra-virgin olive oil
 * 1/2 cup raw pumpkin seeds
 * Turbinado sugar or other course sugar for finishing

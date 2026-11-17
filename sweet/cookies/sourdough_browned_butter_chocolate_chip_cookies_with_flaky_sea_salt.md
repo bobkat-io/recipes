@@ -1,6 +1,6 @@
 # Sourdough Browned Butter Chocolate Chip Cookies with Flaky Sea Salt
 
-This is a great use of sour dough discard. Recipe is adapted from [this King Arthur recipe](https://www.kingarthurbaking.com/recipes/sourdough-chocolate-chip-cookies-recipe). This requires refrigerating the cookie dough overnight. Plan accordingly.
+This is a great use of sourdough discard. Recipe is adapted from [this King Arthur recipe](https://www.kingarthurbaking.com/recipes/sourdough-chocolate-chip-cookies-recipe). This requires refrigerating the cookie dough overnight. Plan accordingly.
 
 ## Ingredients
 * 200g unfed sourdough discard
@@ -14,9 +14,11 @@ This is a great use of sour dough discard. Recipe is adapted from [this King Art
 * 3/4 tsp kosher salt
 * 3/4 tsp baking powder
 * 3/4 tsp baking soda
-* 320g dark (60-70% cacao) chocolate, chopped (afood processor works great), divided (255g vs. 65g)
-* 320g milk chocolate, chopped (same re: food processor), divided (255g vs. 65g)
+* 255g dark (60-70% cacao) chocolate, chopped (a food processor works great). Optional: additional 65g to top the cookies
+* 255g semi-sweet chocolate, chopped (same re: food processor). Optional: additional 65g
 * flaky sea salt, to garnish
+
+Another great combination of chocolate is butterscotch + semi-sweet chocolate
 
 ## Directions
 ### Brown the butter
